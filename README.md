@@ -1,6 +1,6 @@
 # Cálculo de factorial
 
-Solución .NET 8 para cálculo de factorial con arquitectura limpia.
+Solución .NET 8 para cálculo de factorial.
 En matemáticas, el factorial de un número entero no negativo 'n', es el producto de la multiplicación de todos los números enteros positivos menores o iguales que 'n'.ejemplo:
 
 5 = 5 * 4 * 3 * 2 * 1 = 120
@@ -17,6 +17,7 @@ Esta solución implementa una calculadora de factorial que expone la funcionalid
 
 Folder PATH listing
 Volume serial number is 8078-5372
+```text
 C:.
 |   FactorialSolution.sln
 |   README.md
@@ -83,6 +84,7 @@ C:.
     \---FactorialService.Tests
         |   FactorialControllerIntegrationTests.cs
         |   FactorialService.Tests.csproj
+```text
 
 ## Cómo Ejecutar
 
