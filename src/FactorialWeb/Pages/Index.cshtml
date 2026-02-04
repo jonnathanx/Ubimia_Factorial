@@ -1,0 +1,22 @@
+﻿@page
+@model IndexModel
+
+<h2>Calculadora de Factorial</h2>
+
+<form method="post">
+    <label>Ingrese un número entero (0-@Model.MaxValue):</label>
+    <input type="number" name="Number" value="@Model.Number" min="@Model.MinValue" max="@Model.MaxValue" />
+
+    <button type="submit">Calcular</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Result))
+{
+    <p><strong>Resultado:</strong> @Model.Number! = @Model.Result</p>
+    <p><small>(@Model.DigitCount dígitos)</small></p>
+}
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <p style="color:red;"><strong>Error:</strong> @Model.ErrorMessage</p>
+}
