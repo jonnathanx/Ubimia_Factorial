@@ -15,7 +15,7 @@ public class FactorialControllerIntegrationTests : IClassFixture<WebApplicationF
         _client = factory.CreateClient();
     }
 
-    #region Casos Ok
+    #region Casos Ok.
 
     [Theory]
     [InlineData(0, "1")]
